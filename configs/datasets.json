@@ -1,0 +1,101 @@
+{
+  "self": {
+    "history_steps": 60,
+    "dt_s": 1,
+    "train_window_stride": 8,
+    "horizons_s": [
+      60,
+      120,
+      300,
+      600
+    ],
+    "drivers": [
+      "recorded_current",
+      "pump_rpm"
+    ],
+    "targets": [
+      "voltage"
+    ]
+  },
+  "glazkov": {
+    "history_steps": 30,
+    "dt_s": 2,
+    "train_window_stride": 8,
+    "horizons_s": [
+      60,
+      120,
+      300
+    ],
+    "split_cycles": {
+      "train": [
+        1,
+        60
+      ],
+      "validation": [
+        61,
+        80
+      ],
+      "test": [
+        81,
+        100
+      ]
+    },
+    "drivers": [
+      "recorded_current"
+    ],
+    "targets": [
+      "voltage"
+    ]
+  },
+  "montiel": {
+    "history_steps": 60,
+    "dt_s": 1,
+    "train_window_stride": 32,
+    "horizons_s": [
+      60,
+      120,
+      300,
+      600
+    ],
+    "split_experiments": {
+      "train": [
+        1,
+        2
+      ],
+      "validation": [
+        3
+      ],
+      "test": [
+        4
+      ]
+    },
+    "drivers": [
+      "recorded_current",
+      "positive_flow",
+      "negative_flow"
+    ],
+    "targets": [
+      "voltage",
+      "positive_temperature",
+      "negative_temperature"
+    ]
+  },
+  "sandia": {
+    "history_steps": 2,
+    "native_steps": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "sampling": "irregular",
+    "current": "hold_origin_current",
+    "query_times": "supplied_condition",
+    "power_normalization": "maximum_absolute_C10_IV",
+    "split": {
+      "train": "C10",
+      "validation": "C20",
+      "test": "C30"
+    }
+  }
+}

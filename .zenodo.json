@@ -1,0 +1,20 @@
+{
+  "title": "Ada-PALM research code: Physics-guided forecasting of operating responses in vanadium redox flow batteries over extended horizons with electrical residual assessment",
+  "description": "Research implementation of recursive voltage and measured electrolyte-temperature forecasting, controlled component comparisons, electrical residual evaluation, and independent steady hydraulic estimation. The associated manuscript is under revision. Restricted platform data, trained weights, third-party raw data and manuscript files are not included.",
+  "creators": [
+    {
+      "name": "Liu, Linfeng",
+      "affiliation": "The Hong Kong Polytechnic University"
+    }
+  ],
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "vanadium redox flow battery",
+    "physics-guided machine learning",
+    "recursive forecasting",
+    "electrical residual assessment"
+  ]
+}

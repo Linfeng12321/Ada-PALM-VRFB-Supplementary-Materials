@@ -1,0 +1,33 @@
+{
+  "dataset_DOI": "10.17632/fgz5md6dzs.2",
+  "version": 2,
+  "publish_date": "2025-12-29T12:17:04.321Z",
+  "license": "CC BY-NC-ND 4.0",
+  "source_URL": "https://data.mendeley.com/datasets/fgz5md6dzs/2",
+  "files": [
+    {
+      "filename": "Experiment 1.csv",
+      "content_details": {
+        "sha256_hash": "a188abe027a8c93af4fbd057e11c6ebd1d5058c2c2c17196fb7c033d92c2b7de"
+      }
+    },
+    {
+      "filename": "Experiment 2.csv",
+      "content_details": {
+        "sha256_hash": "77c4d7c75f5db29c1114bd5275adba6328e72badbe6c03ed6e8708c784a69adb"
+      }
+    },
+    {
+      "filename": "Experiment 3.csv",
+      "content_details": {
+        "sha256_hash": "d3a1fe545b237800d6340e56dd487beebf293e9bddfb60a65277c37f05442406"
+      }
+    },
+    {
+      "filename": "Experiment 4.csv",
+      "content_details": {
+        "sha256_hash": "5c45cfd41c5f32f6012e4196b7ac53cb3350edfeb481b5787eacb8f9ce7414b8"
+      }
+    }
+  ]
+}
