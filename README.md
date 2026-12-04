@@ -11,6 +11,7 @@ The recorded results depend on the dataset, horizon and operating condition. Thi
 The reference research environment uses Python 3.10, PyTorch 1.12.1, NumPy 1.23.5 and pandas 1.5.3. Use a fresh Python 3.10 virtual environment and run these commands from the checkout root:
 
 ```text
+python -m pip install "setuptools>=65" wheel
 python -m pip install -r requirements-frozen.txt
 python -m pip install --no-build-isolation --no-deps .
 python -m pytest -q
@@ -31,6 +32,8 @@ The software contains the genuine revision implementations with portable paths a
 - Self-built data require authorization. Pump speed is an input in rpm; an unavailable flow calibration is not inferred. Associated raw data, initial/checkpoint weights and derived results are excluded from this software license.
 
 Read [data sources and rights](docs/DATA_SOURCES.md), [protocols](docs/PROTOCOLS.md) and [implementation](docs/IMPLEMENTATION.md) before preparing real data. Command help covers `prepare`, `train`, `evaluate`, `train-component`, `train-sensitivity`, `evaluate-component` and `evaluate-sensitivity`. Formal training and full inference are input-dependent research operations, not part of the quick smoke check.
+
+For the existing Sandia checkpoint/query-grid caller, reduced 0D fixed/native-time callers, and independent steady hydraulic caller, see [concrete model examples and installation prerequisites](docs/EXISTING_MODEL_EXAMPLES.md). These wrappers do not fit parameters or train models. They require separately obtained data and existing fitted parameters/checkpoints; no restricted artifact is distributed.
 
 ## Layout
 

@@ -1,5 +1,7 @@
 # Reproduction levels
 
+Concrete calls for Sandia, reduced 0D and steady hydraulics, including the required input schemas and installation build tools, are documented in [existing model examples](EXISTING_MODEL_EXAMPLES.md). The example wrappers call the previously accepted implementations without modifying them. Their CLI/syntax checks are separate from the previously passed 37-test suite and do not constitute another scientific evaluation.
+
 The quick execution uses generated data only. It exercises preprocessing-shaped inputs, the actual four fixed-duration model/loss entries, three measured-response architectures, all five component paths, recursive predictions, independent metrics, output persistence and one synthetic engineering plot. Synthetic outputs are labelled and cannot substantiate a research result.
 
 Unit tests independently check metric values, aggregation, zero reference variance, current signs, finite perturbation algebra, recurrent feedback, graph parameter counts, gradients, clipping and irregular queries. They do not retrain paper models. The release preparation also compares original/portable model functions on common synthetic inputs and independently checks retained frozen statistics privately. Such private checks do not grant public access to those arrays.
