@@ -3,6 +3,9 @@ message: "Please cite this software and the associated research manuscript when 
 type: software
 title: "Ada-PALM research code: Physics-guided forecasting of operating responses in vanadium redox flow batteries over extended horizons with electrical residual assessment"
 version: 1.0.0
+doi: "10.5281/zenodo.24815157"
+date-released: 2026-12-04
+url: "https://doi.org/10.5281/zenodo.24815157"
 authors:
   - family-names: Liu
     given-names: Linfeng
